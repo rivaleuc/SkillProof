@@ -11,8 +11,8 @@ with a 0–100 score. The verdict is accepted only when validators agree on the 
 (comparative equivalence on pass/fail), not on the exact score or the wording of the reasoning. The score
 and reasoning are advisory; `passed` is the consensus output.
 
-- **Contract (Bradbury, chain 4221):** `DEPLOY_PENDING`
-- **Explorer:** https://explorer-bradbury.genlayer.com/contract/DEPLOY_PENDING
+- **Contract (Bradbury, chain 4221):** `0x92bef0f40Ef3916F90196001714D9A763523d426`
+- **Explorer:** https://explorer-bradbury.genlayer.com/contract/0x92bef0f40Ef3916F90196001714D9A763523d426
 
 ---
 
@@ -75,5 +75,5 @@ and a score inside `[0, 100]` (under the shim the consensus returns the normaliz
 genlayer deploy --contract contracts/skill_proof.py
 ```
 
-After deployment, replace the `DEPLOY_PENDING` placeholder in `.env.example` and above with the deployed
+After deployment, replace the `0x92bef0f40Ef3916F90196001714D9A763523d426` placeholder in `.env.example` and above with the deployed
 contract address.
